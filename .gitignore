@@ -1,0 +1,57 @@
+# Build and release output
+build/
+build-*/
+dist/
+*.zip
+*.obj
+*.pdb
+*.log
+
+# Libraries downloaded by build.bat (third_party/asdcplib is part of the repository)
+third_party/ffmpeg/
+third_party/ffmpeg-tmp/
+third_party/imgui/
+third_party/imgui-*/
+third_party/openjpeg-*/
+third_party/expat/
+third_party/expat_tmp/
+third_party/libexpat-*/
+third_party/nvjpeg2k/
+third_party/libnvjpeg_2k-*/
+
+# Keys, certificates and personal settings: never publish
+*_KEYS.txt
+*.pem
+*.key
+*.pfx
+*.p12
+certs*/
+settings.ini
+recipients.txt
+
+# Projects, media and packages made while testing
+*.wdcp
+*.mxf
+*.mp4
+*.mov
+*.mkv
+*.wav
+
+# Internal working notes
+docs/
+
+# Editors and Windows
+.vs/
+*.user
+Thumbs.db
+desktop.ini
+
+# Scratch output of conversions and tests
+_work/
+*.tmp
+*_SHEET.txt
+*_VERIFICATION.txt
+*.bak
+_windcp_resume.txt
+layout.txt
+WinDCP-selftest/

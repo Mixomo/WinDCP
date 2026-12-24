@@ -1,0 +1,46 @@
+#include <windows.h>
+
+// The application icon (Explorer, title bar, taskbar). Regenerate with tools/make_icon.ps1.
+1 ICON "../res/windcp.ico"
+
+// The subtitle font used when none is chosen (SIL Open Font License 1.1, see res/fonts).
+101 RCDATA "../res/fonts/LiberationSans-Regular.ttf"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,0
+ PRODUCTVERSION 1,0,0,0
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x0L
+ FILEOS 0x40004L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "CompanyName", "Ezequiel Casas (Mixomo)"
+#ifdef WINDCP_PLAYER
+            VALUE "FileDescription", "WinDCP Player - DCP player"
+            VALUE "InternalName", "WinDCPPlayer"
+            VALUE "OriginalFilename", "WinDCPPlayer.exe"
+#elif defined(WINDCP_VERIFIER)
+            VALUE "FileDescription", "WinDCP Verifier - DCP verifier"
+            VALUE "InternalName", "WinDCPVerifier"
+            VALUE "OriginalFilename", "WinDCPVerifier.exe"
+#else
+            VALUE "FileDescription", "WinDCP - DCP converter"
+            VALUE "InternalName", "WinDCP"
+            VALUE "OriginalFilename", "WinDCP.exe"
+#endif
+            VALUE "FileVersion", "1.0.0"
+            VALUE "LegalCopyright", "Copyright (C) 2026 Ezequiel Casas (Mixomo). GPL-3.0-or-later."
+            VALUE "ProductName", "WinDCP"
+            VALUE "ProductVersion", "1.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
